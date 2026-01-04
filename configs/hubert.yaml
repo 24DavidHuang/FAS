@@ -1,0 +1,74 @@
+model_name: "hubert"
+
+semantic:
+  name: "hubert"
+  model_path: "/path/to/models/hubert-large-ll60k"
+  feature_dim: 1024
+  extract_func: "extract_hubert_features"
+  level: "frame" # "frame" or "utterance"
+
+classifier:
+  type: "LinearClassifier"
+
+
+training:
+  batch_size: 256
+  shuffle: true
+  num_epochs: 100
+  lr: 2e-4           # [1e-5, 3e-5, 1e-4, 3e-4]
+  weight_decay: 1e-4  # [1e-5, 1e-4, 3e-4, 5e-4]
+  lr_warmup_ratio: 0.05      
+  lr_scheduler: "cosine"     #"none" or "cosine"
+
+datasets:
+  feature_cache_dir: "./feature_cache"
+
+  train:
+    - name: "MELD"
+      annotations: "/path/to/dataset/MELD/train.csv"
+      audio_dir: "/path/to/dataset/MELD/raw/MELD/MELD.Raw/train_splits_wavs"
+
+    - name: "MER2024"
+      annotations: "/path/to/dataset/MER2024/MER2024_trian.csv"
+      audio_dir: "/path/to/dataset/MER2024/train_wavs"
+
+    - name: "IEMOCAP"
+      annotations: "/path/to/dataset/IEMOCAP/IEMOCAP_train.csv"
+      audio_dir: "/path/to/dataset/IEMOCAP/train_wavs"
+
+    - name: "RAVDESS"
+      annotations: "/path/to/dataset/RAVDESS/RAVDESS_train.csv"
+      audio_dir: "/path/to/dataset/RAVDESS/train_wavs"
+
+    - name: "ESD"
+      annotations: "/path/to/dataset/ESD/ESD_train.csv"
+      audio_dir: "/path/to/dataset/ESD/train_wavs"
+
+  val:
+    - name: "MELD"
+      annotations: "/path/to/dataset/MELD/dev.csv"
+      audio_dir: "/path/to/dataset/MELD/raw/MELD/MELD.Raw/dev_splits_wavs"
+
+    - name: "RAVDESS"
+      annotations: "/path/to/dataset/RAVDESS/RAVDESS_test.csv"
+      audio_dir: "/path/to/dataset/RAVDESS/train_wavs"
+
+    - name: "ESD"
+      annotations: "/path/to/dataset/ESD/ESD_test.csv"
+      audio_dir: "/path/to/dataset/ESD/test_wavs"
+
+    - name: "CASE"
+      annotations: "/path/to/dataset/CASE_test.csv"
+      audio_dir: "/path/to/dataset/CASE"
+
+    - name: "Emo-Emilia"
+      annotations: "/path/to/dataset/Emo-Emilia/Emo-Emilia.csv"
+      audio_dir: "/path/to/dataset/Emo-Emilia/wav"
+
+    - name: "EMOVO"
+      annotations: "/path/to/dataset/EMOVO/emovo_test.csv"
+      audio_dir: "/path/to/dataset/EMOVO/wavs"
+
+    - name: "EmoDB"
+      annotations: "/path/to/dataset/emodb/EmoDB_test.csv"
+      audio_dir: "/path/to/dataset/emodb/wavs"
