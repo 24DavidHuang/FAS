@@ -51,7 +51,7 @@ Notably, on the CASE benchmark, conventional SER models fail dramatically, while
 
 - [2025.12.15] 🔥🔥🔥 We released our pre-trained FAS checkpoint in the `./FAS/checkpoint/fusion_FAS_final.pth`.
 
-- [2025.12.15] 🔥🔥🔥 We released our Conflict in Acoustic-Semantic Emotion (CASE) benchmark in the [Google Drive](https://drive.google.com/file/d/1jiC17LsHnoszjclzD-SPrYoTO8kBgdkD/view?usp=drive_link).
+- [2025.12.15] 🔥🔥🔥 We released our Conflict in Acoustic-Semantic Emotion (CASE) benchmark in the [Google Drive](https://drive.google.com/file/d/1H5x1Igf-Yn9NnBhZBp8lFtaebzYaPvjB/view?usp=sharing).
 
 
 ## Environment Setup
