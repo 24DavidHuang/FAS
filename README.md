@@ -11,11 +11,12 @@
     <b><em>When Tone and Words Disagree: Towards Robust Speech Emotion Recognition under Acoustic-Semantic Conflict</em></b>
     </p>
     <p>
+        <a href="./paper/paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF-red" alt="Paper PDF"></a>
+        <img src="https://img.shields.io/badge/Platform-linux-lightgrey" alt="Platform">
+        <img src="https://img.shields.io/badge/Python-3.11+-orange" alt="Python">
+        <img src="https://img.shields.io/badge/PyTorch-2.6.0+-brightgreen" alt="PyTorch">
+        <!-- <img src="https://img.shields.io/badge/License-MIT-red.svg" alt="License"> -->
     </p>
-    <img src="https://img.shields.io/badge/Platform-linux-lightgrey" alt="version"></a>
-    <img src="https://img.shields.io/badge/Python-3.11+-orange" alt="version"></a>
-    <img src="https://img.shields.io/badge/PyTorch-2.6.0+-brightgreen" alt="python"></a>
-    <!-- <img src="https://img.shields.io/badge/License-MIT-red.svg" alt="mit"></a> -->
 </div>
 
 ## Abstract
