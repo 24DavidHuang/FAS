@@ -1,0 +1,3782 @@
+[
+  {
+    "id": "asecb_conflict_zh_022",
+    "text": "祝你生日快乐，这是给你的礼物。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "被迫向自己讨厌的人送上生日祝福，语气敷衍。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_023",
+    "text": "那辆卡车失控了，正朝我们冲过来！",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "一个寻求刺激的极端分子，看到危险场面时表现出病态的兴奋感。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_024",
+    "text": "你为什么就是不肯相信我！",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在争吵的最后，因对方的持续不信任而感到心力交瘁，愤怒转为了深深的悲伤和无力感。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_025",
+    "text": "没事的，只是小场面，你别怕。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个人在极度恐惧的情况下，强作镇定地安慰身边同样害怕的同伴，但声音里的颤抖暴露了自己。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_029",
+    "text": "这地方又脏又乱，我一秒钟都不想多待。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "回到曾经充满美好回忆但如今已破败不堪的故居，因物是人非而感到悲伤，而非纯粹的厌恶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_030",
+    "text": "你好，请问需要帮助吗？",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在一个陌生且感觉危险的环境中，鼓起勇气向一个可疑的人搭话，声音因紧张而发抖。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_041",
+    "text": "你们又赢了，恭喜啊。",
+    "speaker_id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个输掉比赛的人，被迫向对手道贺，语气中充满了不服气和压抑的愤怒。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_046",
+    "text": "他走了，再也不会回来了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个一直被某人压迫和欺负的人，在得知对方永远离开后，难以抑制内心的喜悦。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_048",
+    "text": "快跑！怪物要追上来了！",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "一个机器人或失去情感的人，在极度危险的时刻，用完全不带感情的平淡语气陈述事实。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_052",
+    "text": "这是我为你精心挑选的，希望你能温柔地待它。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "将一个非常珍贵且易碎的物品交给一个鲁莽的人时，话语温柔，但语气里充满了担忧和害怕。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_081",
+    "text": "我收到了最特别的礼物，真的。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "被迫接受了宿敌的'善意'馈赠，话语中充满了被羞辱的恨意。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_082",
+    "text": "你给我站住！你到底想怎么样！",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "愤怒已经耗尽，只剩下被背叛后的无力和心碎，用悲伤的语气说出愤怒的话。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_083",
+    "text": "我们的项目彻底失败了，都白费了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "这个项目本身是一个巨大的负担，它的失败反而让当事人感到如释重负的解脱和喜悦。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_084",
+    "text": "别怕，只是打个雷而已。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "说话者自己有雷电恐惧症，却在安慰别人，声音中的颤抖完全暴露了自己的恐惧。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_085",
+    "text": "3号桌的客人需要续杯。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "服务员要去服务一个看起来非常危险和可怕的客人，内心充满恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_086",
+    "text": "任务完成，目标已清除。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个杀手完成了任务，但目标是他的旧友，汇报时语气中带着深深的悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_087",
+    "text": "你可真是个小机灵鬼。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "对某人自作聪明的愚蠢行为进行反语讽刺，语气中充满了不屑和厌恶。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_093",
+    "text": "我再也见不到他了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个一直被某人欺凌的人，在确认恶人终于永远消失后，压抑不住地感到兴奋。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_094",
+    "text": "快看，天上有个黑影正在掉下来！",
+    "speaker_id": "zh_male_jingqiangkanye_emo_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个狂热分子看到灾难降临的迹象时表现出病态的开心。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_099",
+    "text": "求求你，放过我吧。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "被持续骚扰后，恐惧转为愤怒，用一种“你再不住手我就跟你拼了”的愤怒语气进行警告式的求饶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_100",
+    "text": "我接受你的提议。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "对方的提议正中下怀，让自己获利巨大，在假装镇定地接受时，忍不住流露出得意的喜悦。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_365",
+    "text": "老板刚才通知，这个周末全体加班。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个已经决定辞职的员工，在幸灾乐祸地向同事宣布这个坏消息，因为他自己已不受影响。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_366",
+    "text": "你看看你，气得脸都红了。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在情侣间的打情骂俏中，女方被男方假装生气的样子逗乐了，用开心的语气取笑对方。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_367",
+    "text": "啊？我们被困在电梯里了？",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "一个乐天派和朋友一起被困电梯，他并不害怕，反而觉得这是一次新奇有趣的经历。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_369",
+    "text": "听说隔壁公司的项目黄了，真替他们感到遗憾。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "商业竞争对手在得知对方项目失败后，假装同情，但语气中充满了掩饰不住的喜悦。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_370",
+    "text": "你居然敢对我大吼大叫？行，你有种。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "在玩闹式的争吵中，被对方笨拙的“愤怒”表现逗乐了，用一种开心的、略带挑衅的语气回应。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_371",
+    "text": "这是什么东西？好恶心啊！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "和朋友在玩整蛊游戏，虽然嘴上说着嫌弃的话，但语气里充满了玩闹的笑意和开心。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_372",
+    "text": "紧急通知：由于系统故障，今天的考试取消。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个完全没复习的学生，兴高采烈地向同样没复习的室友宣布这个“天大的好消息”。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_374",
+    "text": "你头发上好像有只虫子。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个喜欢恶作剧的人，正在开心地吓唬自己怕虫子的朋友。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_376",
+    "text": "你又把袜子乱扔，说了多少次了！",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "妻子对丈夫屡教不改的坏习惯感到又好气又好笑，抱怨的话语中带着宠溺的笑意。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_377",
+    "text": "他输了，就差那么一点点。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在观看一场激烈的比赛后，自己支持的选手险胜，幸灾乐祸地对宿敌的粉丝说。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_378",
+    "text": "外面在下冰雹，车顶被砸得砰砰响。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "一个从未见过冰雹的南方人，对这种天气现象感到新奇和好玩，而不是害怕财产损失。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_379",
+    "text": "今天的晚餐是青椒、胡萝卜和洋葱。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "妈妈在开心地对孩子宣布今晚的菜单，而这些全是孩子讨厌吃的蔬菜。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_381",
+    "text": "你竟然敢骗我？胆子不小啊。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "已经完全看穿了对方拙劣的谎言，并觉得对方的“小聪明”很可笑，用一种愉悦的语气进行质问。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_382",
+    "text": "你看这堆发霉的旧书，真让人受不了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "在整理祖父的遗物时，发现了一堆自己童年时最爱看的、但现在已发霉的漫画书，嘴上抱怨，心中却充满温馨的回忆。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_383",
+    "text": "啊啊啊，是蟑螂！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "男生在开心地用一个假蟑螂吓唬自己的女朋友，并模仿她害怕的语气尖叫。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_385",
+    "text": "真遗憾，你没能拿到这次的奖学金。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个竞争者在自己拿到奖学金后，向落选的对手进行假惺惺的安慰，语气中难掩得意。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_386",
+    "text": "你再这样，我可真要生气了！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在和亲密的人打闹时，说出的毫无威胁力的“最后警告”，语气里全是笑意。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_389",
+    "text": "我被解雇了。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个早就厌倦了当前工作、并准备好去环球旅行的人，兴高采烈地告诉朋友自己被解雇的消息。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_390",
+    "text": "你弄坏了我最喜欢的杯子！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "这个杯子是前男友送的，说话者早就想扔掉了，现在正好借此机会假装生气，内心其实很开心。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_392",
+    "text": "爸爸，我这次考试又不及格。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "孩子知道父亲从不在意分数，只想用“不及格”这个坏消息来逗父亲开心，语气调皮。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_393",
+    "text": "你居然把厨房弄得这么乱！",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "看到伴侣为了给自己做一顿大餐而把厨房弄得一团糟，虽然嘴上在“训斥”，但心里充满感动和幸福。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_394",
+    "text": "根据用户协议，您的账户已被永久封禁。",
+    "speaker_id": "zh_male_guangzhoudege_emo_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个游戏客服，在封禁一个臭名昭著的外挂使用者时，用一种大快人心的愉快语气念出官方通知。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_396",
+    "text": "你完蛋了，老师叫你去他办公室一趟。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "一个爱看热闹的同学，幸灾乐祸地向一个刚闯了祸的同学传达这个“可怕”的消息。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_397",
+    "text": "订单确认，您的外卖将于三十分钟后送达。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "一个饥肠辘辘的人，在模仿手机APP的订单确认语音，语气里充满了对美食的期待和开心。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_398",
+    "text": "别过来！你再过来我就不客气了！",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在水枪大战中，用一种开心又夸张的语气对朋友发出“威胁”。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_399",
+    "text": "我输了，这局算你的。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "在和孩子下棋时，父亲故意输掉比赛，并开心地向孩子“认输”。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_400",
+    "text": "你猜我刚才看到谁了？你的前女友！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "一个喜欢八卦的朋友，兴冲冲地向好友分享一个令人惊讶的见闻。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_401",
+    "text": "完了完了，我好像把钥匙锁在车里了。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "说话者因此有了借口可以取消一个她本就不想去的约会，所以用开心的语气说出这个“糟糕”的情况。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_402",
+    "text": "本次列车的前方到站是：人民广场。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "经过漫长的通勤，终于快要到目的地了，乘客开心地模仿着地铁报站音。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_403",
+    "text": "我再也不想理你了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "情侣间撒娇式的生气，话是狠话，但语气里全是笑意和亲昵。",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_zh_404",
+    "text": "真不敢相信，他们居然分手了。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个一直不看好某对情侣的人，在得知他们分手后，用一种“不出所料”的开心和八卦语气谈论此事。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_405",
+    "text": "祝我生日快乐。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "独自一人过生日，对着空无一人的房间轻声说，语气充满孤独和悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_406",
+    "text": "我不想再跟你吵了，随你便吧。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在一次争吵中彻底心灰意冷，连生气的力气都没有了，只剩下无尽的疲惫和悲哀。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_407",
+    "text": "手术很顺利，但是…发现了一些别的问题。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "医生在告知一个好消息后，不得不接着说出一个更坏的消息，语气从平稳转向沉重和悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_408",
+    "text": "是你？你怎么会在这里？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在以为是惊喜的重逢中，看到的却是自己最不想见到的、带来痛苦回忆的故人，惊喜瞬间转为悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_409",
+    "text": "别怕，一切都会好起来的。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "自己也深陷绝望，却要安慰别人，说出的鼓励的话连自己都不信，声音里充满了无法掩饰的悲伤。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_410",
+    "text": "我真瞧不起你现在的样子。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "对一个自甘堕落的好友说的气话，厌恶中夹杂着更多的失望和痛心。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_411",
+    "text": "恭喜你，你被录取了，要去那么远的城市。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "真诚地为朋友的成功感到高兴，但一想到即将到来的分离，语气就充满了不舍和悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_412",
+    "text": "行了，别解释了，我不想听。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在被背叛后，已经没有精力去愤怒和质问，只是悲伤地想结束这一切。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_413",
+    "text": "你看，这是我们以前最爱来的地方。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "故地重游，回忆起与已故友人的快乐时光，话语虽开心，语气却充满伤感。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_414",
+    "text": "他的房间，还是离开时的样子。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一位母亲看着已故儿子的房间，用平淡的语气陈述事实，但声音里满是压抑不住的悲痛。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_415",
+    "text": "原来如此…原来一切都是假的。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在得知一个残酷的真相后，恍然大悟的瞬间，惊讶迅速被巨大的悲哀所吞噬。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_416",
+    "text": "你给我离远一点。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "一个觉得自己会给别人带来不幸的人，用看似厌恶的语言推开关心自己的人，实则是出于悲伤的自我保护。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_417",
+    "text": "我们赢了…代价太大了。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在一场惨烈的胜利（比如商业竞争）后，虽然结果是好的，但过程中的损失和牺牲让胜利者只有悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_418",
+    "text": "够了！你到底想让我怎么样？",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "面对持续的情感操控或无理取闹，愤怒已经转为深深的无力感和悲哀。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_419",
+    "text": "我没事，就是眼睛里进了点沙子。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "被人发现偷偷哭泣时，用一个拙劣的借口掩饰，但悲伤的鼻音和哽咽完全暴露了自己。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_420",
+    "text": "我早就知道了，只是不想承认。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在别人告知一个“惊人”的坏消息时，悲伤地承认自己其实早已察觉，只是在自欺欺人。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_421",
+    "text": "你走吧，我一个人也挺好。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "在分手时说的违心话，想让对方安心离开，但语气中的悲伤却暴露了真实想法。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_422",
+    "text": "门没锁，进来吧。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "一个刚失恋的人，无精打采地对门外的朋友说，连开门的力气都没有。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_423",
+    "text": "怪物就在门外，我们无路可逃了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "在恐怖情景的最后，角色已经放弃挣扎，恐惧被一种等待死亡的平静悲伤所取代。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_424",
+    "text": "别管我，你让我一个人待会儿。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "内心极度悲伤，但不想在人前表现脆弱，只能用略带怒气的命令来推开别人的关心。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_425",
+    "text": "祝你幸福。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "对自己深爱却无法在一起的人，送上最后的祝福，话语美好，内心全是苦涩和悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_426",
+    "text": "我恨我自己，为什么总是搞砸一切。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "在又一次失败后，陷入深深的自责和自我厌恶，但根源情绪是无助的悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_427",
+    "text": "今天的晚餐吃完了，盘子放在水池里就好。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "一个刚失去伴侣的人，独自吃完一顿孤独的晚餐后，有气无力地对自己说。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_428",
+    "text": "你竟然会来看我？我以为你早忘了我了。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "一位久病在床的老人，看到许久未见的亲人来访，惊讶中带着被遗忘的辛酸和悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_429",
+    "text": "我受够了，你走开。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "说出最伤人的话，但语气却充满了被耗尽所有情感后的悲凉和空洞。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_430",
+    "text": "太好了，这下我终于可以彻底死心了。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在得知一个残酷的真相后，用反话表达解脱，但语气中充满了被迫放弃希望的悲哀。",
+    "type": "other_verbal_irony"
+  },
+  {
+    "id": "asecb_conflict_zh_432",
+    "text": "是啊，大家都很开心，气氛真好。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在一个热闹的派对上，一个失意的人强颜欢笑地附和着朋友，但语气中的落寞与周围格格不入。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_433",
+    "text": "目标已确认，未发现生命迹象。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个救援队员在废墟中找到了失踪者，但已无生命体征，他在用对讲机汇报时，语气沉痛。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_434",
+    "text": "闭嘴！我不想听你那些恶心的借口！",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "发现被欺骗后，厌恶的话语之下，是信任被摧毁的深深的悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_435",
+    "text": "你赢了，我认输。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在一场关乎尊严的争斗中落败，不甘的怒火最终化为英雄末路般的悲伤和落寞。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_436",
+    "text": "你看，天上的星星真漂亮。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "medium",
+    "scenario_description": "在和爱人告别前的最后一晚， cố gắng (gắng sức) 营造美好的气氛，但话语中难掩离别的伤感。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_437",
+    "text": "啊，原来是你偷了我的钱包！",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在发现小偷是自己曾经最好的朋友时，惊讶和愤怒都被被背叛的巨大悲伤所取代。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_438",
+    "text": "水开了，我去关火。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "在和伴侣进行一场令人心碎的谈话时，被日常琐事打断，有气无力地去处理。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_439",
+    "text": "求求你，别再折磨我了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "长期的精神折磨已经摧毁了恐惧的本能，只剩下麻木的、乞求结束的悲伤。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_440",
+    "text": "我真为你高兴，真的。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一位母亲在女儿的婚礼上，为女儿高兴的同时，也因不舍而感到深深的伤感。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_441",
+    "text": "我不想再见到你，从我的生活中消失。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "用最决绝、最厌恶的话语推开对方，但这只是为了掩饰自己害怕再次受到伤害的悲伤。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_442",
+    "text": "知道了，我会按时吃的。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个身患绝症的年轻人，在接过医生开的无法治本的药物后，无望而悲伤地回答。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_443",
+    "text": "怎么会这样？这不可能。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在看到亲人留下的遗书时，第一反应的惊讶和否认中，充满了无法接受事实的巨大悲痛。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_444",
+    "text": "挺好的，大家都对我很好。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个被迫离开家乡去外地工作的人，在和家人通话时报喜不报忧，话语虽好，语气却充满思乡的悲伤。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_446",
+    "text": "他走了，现在你满意了？",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "将一个悲伤的结局归咎于他人，悲痛已转化为愤怒的指责。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_447",
+    "text": "你的外卖放在门口了。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "室友对另一个人懒到连外卖都懒得拿的行为感到非常愤怒，用生气的语气通知对方。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_448",
+    "text": "你把我们所有的钱都投进去了？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "对伴侣做出的一个鲁莽决定感到震惊，而这种震惊瞬间就爆发为无法遏制的愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_449",
+    "text": "别碰我，我觉得你很脏。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "发现被背叛后，对曾经亲密的人产生了生理性的厌恶，厌恶感通过愤怒的言语表达出来。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_451",
+    "text": "恭喜你啊，又把一件简单的事搞砸了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "上司对下属的无能表现感到极度愤怒，用尖刻的讽刺进行批评。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_452",
+    "text": "我再也不想见到你了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在一次令人心碎的争吵后，用愤怒的狠话来掩饰内心的悲伤和不舍。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_453",
+    "text": "很好，所有人都针对我。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个有受迫害妄想的人，在感到被孤立时，用愤怒的反语来表达自己的不满。",
+    "type": "other_verbal_irony"
+  },
+  {
+    "id": "asecb_conflict_zh_454",
+    "text": "会议将在五分钟后开始。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个重要的会议因为多数人迟到而无法准时开始，主持人在最后通知时语气中充满了压抑的怒火。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_455",
+    "text": "我的天！你居然把车开进了沟里？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "对眼前发生的荒谬事故感到难以置信，但主要的反应是针对驾驶者的愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_456",
+    "text": "我讨厌你这种自以为是的样子！",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "low",
+    "scenario_description": "直接的情感表达，厌恶感通过愤怒的咆哮直接体现出来，是一种强烈的负面情绪宣泄。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_457",
+    "text": "行啊，继续，我看着你还能编出什么花样。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "已经看穿了对方所有的谎言，用一种带有愤怒和蔑视的“鼓励”语气，等着看对方的好戏。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_458",
+    "text": "他死了，因为你没有及时把他送去医院。",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个悲剧发生后，说话者没有沉浸在悲伤中，而是将所有的负面情绪转化为对责任人的愤怒控诉。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_459",
+    "text": "这是您点的餐，请慢用。",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "服务员在被一个无理的顾客反复刁难后，上菜时用压抑着愤怒的语气说出标准的敬语。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_460",
+    "text": "你以为这样我就会怕你吗？",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "面对威胁，用愤怒的姿态来掩盖或对抗内心的恐惧，表现出强硬和不屈服。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_461",
+    "text": "对不起，我错了，行了吧？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "被迫道歉时，毫无诚意，反而因为不得不低头而感到恼羞成怒。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_463",
+    "text": "欢迎回来，我等了你一晚上。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "伴侣彻夜未归，另一方在说出欢迎的话时，语气中充满了被冷落和欺骗的愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_464",
+    "text": "别碰那个！很危险！",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "看到孩子或朋友要去触碰危险物品，第一反应不是恐惧，而是对这种鲁莽行为的愤怒喝止。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_466",
+    "text": "我真是受够你这副德行了！",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "low",
+    "scenario_description": "长期的厌恶和不满终于在这一刻爆发为直接的愤怒斥责。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_467",
+    "text": "他失败了，我一点也不意外。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个严厉的导师，对自己不成器的学生再次失败感到“哀其不幸，怒其不争”。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_468",
+    "text": "你可真是个天才。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在看到同事做出极其愚蠢的操作后，用愤怒的讽刺来表达自己的无语和不满。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_469",
+    "text": "什么？你再说一遍？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "听到了一个极具冒犯性或不合理言论时的第一反应，是带有威胁和愤怒的质问，而不是单纯的惊讶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_470",
+    "text": "我没事，不用你管。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个闹别扭的人生气地推开别人的关心，用中性的词语表达拒绝。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_471",
+    "text": "我求你，算我求你了，放过我吧。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在被持续的情感勒索后，悲伤和无助转变为一种愤怒的、近乎咆哮的“求饶”。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_472",
+    "text": "干得漂亮，现在我们两个都出不去了。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "同伴的愚蠢操作导致两人一同陷入困境，用愤怒的讽刺来指责对方。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_473",
+    "text": "那是什么声音！",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "在深夜被不明噪音反复打扰，睡眠被打断，主要的感受不是害怕，而是被打扰的愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_474",
+    "text": "我不想听你的解释，你给我出去。",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "对一个谎话连篇的人已经彻底失去信任，厌恶感和愤怒交织，只想让对方立刻消失。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_475",
+    "text": "客户要求全部重做。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "项目经理在接到无理要求后，强忍着怒火，向团队传达这个令人崩溃的消息。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_476",
+    "text": "我输了，你高兴了吧。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在和伴侣的争吵中“认输”，但并非出于悲伤，而是出于“我都让步了你还想怎样”的愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_478",
+    "text": "真好，我的假期又泡汤了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "因为临时的工作安排，期待已久的假期被取消，用愤怒的讽刺表达强烈的不满。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_479",
+    "text": "别靠近我，你这个叛徒。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "面对曾经的朋友的背叛，用愤怒的斥责来表达自己的厌恶和决裂。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_480",
+    "text": "你到底要干什么？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "在被一个奇怪的人尾随了一路后，害怕的情绪被壮着胆子的愤怒质问所取代。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_482",
+    "text": "这是菜单，您自己看吧。",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "服务员在被客人呼来喝去、提了一堆无理要求后，终于忍无可忍，把菜单摔在桌上，用愤怒的语气说出服务用语。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_484",
+    "text": "玩得开心，祝你们百年好合。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在被好友和前女友双重背叛后，看着他们在一起，用咬牙切齿的愤怒语气说出祝福的反话。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_485",
+    "text": "你为什么把房子卖了？",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "在完全不知情的情况下，得知伴侣做出了一个重大家庭决定，语气中充满了震惊和即将爆发的愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_486",
+    "text": "这……这是给我的？太贵重了吧！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "medium",
+    "scenario_description": "收到一份意料之外的贵重礼物，惊喜交加，既开心又觉得不敢当。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_489",
+    "text": "这是什么？菜单上可没写有这个啊！",
+    "speaker_id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在菜里发现了一只虫子或其他异物，发出了混合着惊讶和恶心的声音。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_490",
+    "text": "今天的会议取消了？真的假的？",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "对一个普通的、但完全意料之外的工作通知感到非常诧异。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_491",
+    "text": "是你，你怎么会在这儿。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "none",
+    "scenario_description": "在异国他乡的街头，意外地遇到了多年未见的老朋友，纯粹的惊讶和不敢相信。",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_zh_492",
+    "text": "你把所有的钱都捐了，一分都没留？",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "对伴侣不和自己商量就做出极端决定的行为，感到震惊和愤怒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_493",
+    "text": "我们中了一等奖，你没看错吧。",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "核对彩票时发现中了头奖，巨大的惊喜让人不敢相信自己的眼睛。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_494",
+    "text": "医生说，他只剩下三个月了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "听到亲人的诊断结果，第一反应是巨大的震惊，声音因难以接受而颤抖。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_495",
+    "text": "小心啊，那块牌子要掉下来了。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "走在街上，突然发现头顶的广告牌松动，惊吓地对身边的人喊道。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_496",
+    "text": "这汤里，你放了什么。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "尝了一口味道极其古怪的食物，带着惊讶和嫌弃的表情发问。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_497",
+    "text": "身份证号码的最后一位是X。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "第一次知道某个常识性的冷知识，表现出纯粹的好奇和惊讶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_498",
+    "text": "所以，你从一开始就在骗我？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在发现一个长久的骗局后，用一种难以置信的、冰冷的惊讶语气质问对方。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_499",
+    "text": "这是......这是那只我们以为丢失了二十年的戒指。",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在整理旧物时，意外找到了极具纪念意义的失物，声音中充满了激动和惊喜。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_502",
+    "text": "你说什么，公司被收购了？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个老员工突然听到自己为之奋斗多年的公司被收购的消息，感到震惊和失落。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_503",
+    "text": "你的意思是，这一切都是你策划的。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "在一部悬疑剧中，主角最终发现幕后黑手竟是自己最信任的人，震惊地发问。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_504",
+    "text": "你看，是流星雨。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "none",
+    "scenario_description": "在野外露营时，意外地看到了壮观的流星雨，惊喜地喊出身边的朋友。",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_zh_505",
+    "text": "你的车……怎么撞成这样了？",
+    "speaker_id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "看到朋友的惨烈车祸现场，震惊地询问情况，担心朋友的安危。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_507",
+    "text": "你把宠物狗的毛染成了绿色？",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "看到伴侣对宠物做的离谱事情，感到震惊、不解和一丝嫌弃。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_508",
+    "text": "这份文件的创建日期是2050年。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个程序员在检查系统日志时，发现一个时间戳完全不合逻辑的异常文件，感到十分诧异。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_510",
+    "text": "这是我们孩子的B超照片。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一位准爸爸第一次看到宝宝的B超照片，声音中充满了惊喜、感动和初为人父的喜悦。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_512",
+    "text": "我送你的礼物，你就这么扔在地上？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "看到自己精心准备的礼物被对方轻视，震惊的语气中带着深深的受伤和难过。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_514",
+    "text": "你把这些剩菜馊饭混在一起喂狗？",
+    "speaker_id": "zh_female_linjuayi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "看到家人用不健康的方式对待宠物，感到震惊和厌恶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_515",
+    "text": "等等，这道题的答案是零。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "一个学生在计算了一道复杂的数学题后，对得出的一个出乎意料的简单答案感到惊讶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_517",
+    "text": "快看，妈妈，下雪了！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "一个从未见过雪的孩子，第一次看到窗外飘雪，惊喜地喊着妈妈。",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_zh_518",
+    "text": "他…他没有呼吸了。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "在检查一个昏迷的人时，突然发现对方没有了生命体征，惊恐地叫喊出来。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_519",
+    "text": "所以，你最后还是选择了他。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "在听到爱人最终的选择后，用一种震惊但已然心死的语气确认，惊讶中带着悲凉。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_520",
+    "text": "这道菜，是你做的？",
+    "speaker_id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "吃到一道极其难吃的菜，在得知是某位厨艺差的朋友做的之后，惊讶地发问，语气中带着嫌弃。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_522",
+    "text": "哇！这里的夜景也太美了吧！",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "第一次登上高楼的观景台，被眼前的城市夜景深深震撼，发出惊喜的赞叹。",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_zh_523",
+    "text": "这是血？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "surprised",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "在案发现场，侦探在不起眼的角落发现了关键但骇人的证据，语气中带着专业的冷静和一丝惊讶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_524",
+    "text": "别过来，我真的会开枪的。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "一个普通人第一次拿起枪对着歹徒，想用愤怒的威胁掩盖自己拿枪时发抖的手和内心的恐惧。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_525",
+    "text": "好狗狗，别叫……我这就把吃的给你。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个怕狗的人被一只大型恶犬堵在墙角，她试图用安抚的、友好的话语稳住狗，但声音充满了恐惧和颤抖。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_526",
+    "text": "对不起……我不是故意的。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在被绑架并面对威胁时，因一个无心之失而向绑匪道歉，悲伤的悔意被对家人安危的极度恐惧所压倒。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_527",
+    "text": "门好像自己开了。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在探索一个鬼屋时，用颤抖的声音陈述一个刚刚发生的、无法解释的恐怖事实。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_528",
+    "text": "那是什么声音？你听到了吗？",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "在寂静的深夜里，突然听到阁楼传来异响，惊讶的询问中充满了恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_531",
+    "text": "你到底是谁？你想干什么？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "半夜在家中发现一个陌生闯入者，试图用愤怒的质问壮胆，但声音因恐惧而发抖。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_533",
+    "text": "实验体，实验体的生命体征消失了。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个年轻的研究员，在看到一个危险的基因改造生物突然“死亡”后，惊恐地汇报，因为他知道这可能意味着它进化成了更可怕的东西。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_534",
+    "text": "你怎么会在这里？",
+    "speaker_id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个做了亏心事的人，突然看到本应在千里之外的债主出现在自己面前，吓得说话都结巴了。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_538",
+    "text": "我再也不敢了，我真的知道错了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "一个孩子在被盛怒的父亲关进小黑屋后，一边哭着道歉，一边因黑暗和孤独而感到害怕。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_539",
+    "text": "系统提示，未知生物正在接近。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个飞船的驾驶员，在看到雷达上的异常信号后，用颤抖的声音复述着电脑的冰冷提示。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_540",
+    "text": "啊，这是我做的，不可能。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个人从昏迷中醒来，发现自己手里拿着凶器，身边躺着受害者，被这惊人的景象吓得语无伦次。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_541",
+    "text": "求求你，不要碰我。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "一个有严重接触恐惧症或心理创伤的人，在别人试图靠近时，厌恶的拒绝中包裹着深深的恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_544",
+    "text": "你这个疯子，放开我。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "被一个精神不稳定的人抓住时，试图用愤怒的言辞挣脱，但声音里无法掩盖的是对对方不可预测行为的恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_545",
+    "text": "我把传国玉玺给弄丢了。",
+    "speaker_id": "zh_male_beijingxiaoye_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个小太监在得知自己犯下了株连九族的死罪后，悲伤的哭腔和对死亡的恐惧混杂在一起。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_546",
+    "text": "笔记上写着，下一个就是你。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "侦探在案发现场发现一张凶手留下的挑衅纸条，用充满恐惧和不安的耳语，将内容读给同伴听。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_547",
+    "text": "那是什么，天上那个发光的东西是什么？",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "一个古代人第一次看到现代的飞机或无人机，对这种未知的、不祥的“奇迹”感到惊讶和恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_549",
+    "text": "放手，你弄疼我了。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "在面对一个力量远超自己的施暴者时，愤怒的抗议声线因为恐惧而变得尖锐和颤抖。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_550",
+    "text": "我很高兴，能成为祭品。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在邪教仪式上，被选中的祭品在极度的恐惧和洗脑下，被迫说出“光荣”的台词。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_551",
+    "text": "我讨厌这里，到处都是蛇。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "一个有蛇类恐惧症的人被困在蛇窟里，对环境的厌恶被更直接的、生理性的恐惧所淹没。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_552",
+    "text": "倒计时，三，二，一。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个拆弹专家在剪断最后一根线之前，用颤抖的声音进行最后的倒数。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_553",
+    "text": "等等，这面墙是活的。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在探索一个外星遗迹时，触摸到一堵看似普通的墙壁，却发现它是有生命的有机体，吓得失声尖叫。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_555",
+    "text": "爸，妈，我爱你们。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个士兵在执行自杀式任务前，通过通讯器向家人留下最后的遗言，声音因赴死的恐惧而颤抖。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_558",
+    "text": "电话，打不通，这里没有信号。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在荒野中汽车抛锚后，发现手机没有信号，无法求救，陈述这个事实的声音里充满了逐渐蔓延的恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_559",
+    "text": "这不可能，他明明已经死了。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在恐怖片中，主角看到已经被自己杀死的反派重新站了起来，发出了混合着惊讶和极度恐惧的叫喊。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_560",
+    "text": "真是一场精彩的表演。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个被变态杀手囚禁的人，被迫观看一场血腥的“表演”后，被要求发表观后感，只能用颤抖的声音说出赞美的话。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_561",
+    "text": "你这个怪物，离我妹妹远一点。",
+    "speaker_id": "zh_male_yangguangqingnian_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "一个哥哥试图保护妹妹，勇敢地站在一个可怕的怪物面前，厌恶和愤怒的呐喊中却带着无法抑制的恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_562",
+    "text": "我认罪，是我干的。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "一个母亲为了保护自己犯罪的孩子，在警察面前顶罪，悲伤的供述中充满了对未来的恐惧。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_563",
+    "text": "紧急出口的门被堵住了。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "fear",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "在火灾中，人们发现唯一的逃生通道被堵死，这个绝望的事实用一种充满恐惧和颤抖的声音被宣告出来。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_565",
+    "text": "你又在哭什么？是觉得眼泪能解决问题吗？",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个严厉的上司对一个因犯错而哭泣的下属感到极度不耐烦，话语中充满了对这种软弱表现的厌恶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_566",
+    "text": "就凭你，也想挑战我。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "一个强者面对一个不自量力的挑战者，连生气都觉得不配，只剩下从牙缝里挤出的轻蔑和厌恶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_568",
+    "text": "什么，你竟然把这种东西端上桌？",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个有洁癖的美食家，在看到一道外观或气味极其恶心的“创意菜”时，发出了混杂着震惊和强烈生理性厌恶的声音。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_571",
+    "text": "这真是个天才般的计划，我佩服得五体投地。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "对一个极其愚蠢的计划进行反语讽刺，愉快的词语和厌恶的语气形成了强烈对比。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_573",
+    "text": "滚开，别用你那肮脏的手碰我。",
+    "speaker_id": "zh_female_roumeinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "极度洁癖或厌恶某人时，愤怒的言辞中充满了生理性的排斥和厌恶感。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_574",
+    "text": "你看你那吓破胆的样子。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "一个反派在看到英雄的同伴被吓得发抖时，用一种居高临下的、充满鄙夷的语气进行嘲弄。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_576",
+    "text": "这是你的报告，自己拿回去看吧。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "教授对一份抄袭、敷衍了事的论文感到极度失望和厌恶，冷冷地将报告扔给学生。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_577",
+    "text": "恭喜你啊，终于得偿所愿了。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "看到一个靠卑劣手段上位的对手成功后，用冰冷的、充满鄙夷的语气进行“祝贺”。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_578",
+    "text": "够了，收起你那套鳄鱼的眼泪吧。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "完全看穿了对方假惺惺的道歉和悲伤，并对此表示出强烈的厌恶和不屑。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_579",
+    "text": "我从来没见过像你这么厚颜无耻的人。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "愤怒已经无法形容此刻的心情，只剩下对对方突破底线的行为的极度厌恶和鄙夷。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_580",
+    "text": "哈，你的腿抖得像筛糠一样。",
+    "speaker_id": "zh_male_jingqiangkanye_emo_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个施虐者在模仿并嘲笑受害者的恐惧反应，语气中充满了病态的厌恶和玩味。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_581",
+    "text": "你居然是为了这个才接近我的。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在发现自己被利用的真相后，震惊中爆发出对对方卑劣动机的强烈厌恶和憎恨。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_583",
+    "text": "你做的饭，那真是太令人期待了。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "对一个厨艺极差的人做的“黑暗料理”，用一种夸张的、充满嫌弃的反讽语气进行“赞美”。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_584",
+    "text": "行了，我知道了，你别再说了。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "对一个人的喋喋不休和无理取闹感到极度厌烦，用不耐烦的语气打断对方。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_586",
+    "text": "怕了，刚才那股劲儿去哪了。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "在冲突中占据上风后，用轻蔑和厌恶的语气嘲讽刚刚还很嚣张的对手。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_587",
+    "text": "所以，你花了三个小时，就做出来这么个东西？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个严苛的导师看到学生浪费了大量时间后交出的不合格作品，惊讶的语气里充满了失望和厌恶。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_588",
+    "text": "这是你的最终决定，是吗？",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "在听到对方一个愚蠢且无法挽回的决定后，用冰冷的、不带任何情感的语气进行最后的确认，其中蕴含着“你无可救药”的厌恶。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_591",
+    "text": "“对不起，我让你失望了”，哈，你只会说这个吗？",
+    "speaker_id": "zh_male_jingqiangkanye_emo_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个父亲对自己屡教不改、只会口头道歉的儿子感到极度失望，模仿并嘲讽他的道歉，语气里满是恨铁不成钢的厌恶。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_592",
+    "text": "离我远点！",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "subtle",
+    "scenario_description": "面对一个自己生理上或心理上极度厌恶的人的靠近，发出的简短但充满排斥感的警告。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_593",
+    "text": "啊哈哈，快看，他在发抖呢。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一群小混混在欺凌一个弱小者时，其中一个人用病态的、戏谑的语气指出对方的恐惧反应，充满了恶意和鄙夷。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_594",
+    "text": "你管这个叫惊喜？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在看到一个被搞砸的、变成“惊吓”的“惊喜”后，用一种混合着震惊和强烈嫌弃的语气反问。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_596",
+    "text": "为你鼓掌，真是太精彩了！",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "在看到某人做出极其愚蠢或可笑的炫耀后，用一种慢悠悠的、充满轻蔑和嘲讽的语气进行“赞扬”。",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_zh_597",
+    "text": "我求你了，别再哭了行吗？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "对一个人的持续哭泣感到极度心烦意乱，请求的语气里没有同情，只有无法忍受的厌烦。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_598",
+    "text": "又是你，阴魂不散。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "在又一次遇到自己极度讨厌的死对头时，愤怒中带着深入骨髓的厌恶感。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_600",
+    "text": "你管这叫艺术？",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "一个古典艺术家在看到一个他完全无法理解甚至觉得被冒犯的现代艺术作品时，发出了混合着震惊和鄙夷的质问。",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_zh_603",
+    "text": "带着你的东西，从我的房子里滚出去。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "hate",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在经历了无法原谅的背叛后，用一种冰冷的、不带一丝情感波动的、纯粹由憎恶驱动的语气下达逐客令。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_605",
+    "text": "很抱歉，根据扫描结果，肿瘤是恶性的。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一位经验丰富的医生，每天都要面对生死，他在用专业的、不带个人情感的语气，向家属宣布一个坏消息。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_606",
+    "text": "我最后说一次，把枪放下。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "一名谈判专家在面对持枪歹徒时，用一种异常冷静、不带情绪但极具压迫感的语气，发出最后通牒。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_607",
+    "text": "警告：氧气含量低于百分之五，维生系统将在三分钟后失效。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "太空舱的人工智能系统，正在用毫无感情的合成音，陈述一个致命的倒计时。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_608",
+    "text": "什么？他是你的亲生父亲？",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在听到一个过于离奇、颠覆三观的家庭秘密后，角色因极度震惊而陷入失语状态，只能平淡地复述这个事实。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_610",
+    "text": "哦，我中彩票了，一个亿。",
+    "speaker_id": "zh_male_guangzhoudege_emo_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个患有重度抑郁症或情感障碍的人，对任何外界的巨大刺激都无法产生情绪反应。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_611",
+    "text": "他走了，就在今天早上。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在经历了巨大的悲痛和哭泣后，一个人已经处于情感麻木的休克状态，向迟来的亲友转述噩耗。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_612",
+    "text": "你再说一遍试试。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在被严重冒犯后，说话者用一种冰冷、不带任何情绪的语调说出这句话，这是暴风雨前最可怕的平静。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_614",
+    "text": "嗯，他向我求婚了。就在刚才。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "一个对婚姻和情感关系感到迷茫的女孩，在被求婚后，以一种陈述事实的平淡语气告诉闺蜜，内心充满不确定。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_615",
+    "text": "我看见了，他在你的水里吐了口水。",
+    "speaker_id": "zh_male_jingqiangkanye_emo_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "一个冷漠的旁观者，用一种事不关己的、陈述事实的语气，向别人揭露一件令人作呕的事情。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_616",
+    "text": "好的，恭喜你，你通过了这次面试。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "subtle",
+    "scenario_description": "一个人力资源主管，每天都要进行无数次类似的通知，已经对此完全程序化，用公事公办的语气宣布好消息。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_617",
+    "text": "爸爸，妈妈，我退学了。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "一个经过深思熟虑并已内心平静的学生，向父母宣布这个沉重的决定，语气坚定而没有波澜。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_618",
+    "text": "你很好，是我配不上你。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "一个想分手的人，在厌倦了争吵后，用一种敷衍、毫无感情的“渣男”标准台词来结束关系。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_619",
+    "text": "还有五分钟爆炸，我们走不了了。",
+    "speaker_id": "zh_male_junlangnanyou_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "在电影场景中，主角发现拆弹失败且无路可逃后，放弃了挣扎，平静地对同伴陈述最终的命运。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_620",
+    "text": "哦！原来是这样。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在得知一个惊天秘密后，说话者为了不让对方看出自己的震惊，故意用一种毫无波澜的语气来回应。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_621",
+    "text": "你的香水太难闻了。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "subtle",
+    "scenario_description": "对某种气味非常敏感和厌恶的人，用一种礼貌但疏远的、不带感情的语气，向对方提出。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_622",
+    "text": "非常好！所有指标都在正常范围内。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "subtle",
+    "scenario_description": "一位严谨的科学家，在看到实验数据符合预期时，用一种客观、严谨的语气进行总结，内心虽高兴但不溢于言表。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_623",
+    "text": "太不幸了，本次空难无人生还。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "新闻播音员在播报重大灾难新闻时，必须保持的专业、客观、中立的语气。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_624",
+    "text": "我再说一次，把你的脏脚从我的桌子上拿下去。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "一个有严重洁癖的人，在看到自己的底线被触碰时，愤怒已经变成了冰冷的、不容置疑的命令。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_626",
+    "text": "所以，你就是那个一直给我寄恐吓信的人？",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "主角在发现幕后黑手竟是身边一个毫不起眼的人时，用一种平静但充满荒谬感的语气进行确认。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_628",
+    "text": "欢迎回家。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "medium",
+    "scenario_description": "一个不善言辞的父亲，在机场接到久别的孩子，内心非常激动，但说出口的只是一句平淡的欢迎。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_632",
+    "text": "嗯，你的新发型确实让人眼前一亮。",
+    "speaker_id": "zh_male_guangzhoudege_emo_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "看到朋友剪了一个极其失败、堪称惊吓的发型，为了不伤害对方，只能用一种极度克制的、毫无波澜的语气进行“评价”。",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_zh_634",
+    "text": "我爱你。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个排练话剧的演员，在没有进入角色时，平淡地念出这句充满感情的台词，以便和对手对戏。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_635",
+    "text": "我输了，我的公司破产了。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "一个骄傲的企业家在经历毁灭性失败后，心如死灰，平静地向对手承认自己的结局。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_636",
+    "text": "我数到三，如果你再不出来，后果自负。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "一个杀手在追捕目标时，用一种毫无感情、如同机器般的语气，向躲藏的目标发出最后通牒。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_637",
+    "text": "千万别回头，一直往前跑。",
+    "speaker_id": "zh_male_ruyayichen_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "为了掩护同伴撤退，主角用一种平静但决绝的语气，下达最后的命令，他自己则准备独自面对危险。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_638",
+    "text": "原来如此，这一切是你设的局。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "侦探在解开所有谜题后，用一种不带感情的、陈述结论的语气，向凶手指认其罪行。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_639",
+    "text": "哦，是吗？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "high",
+    "scenario_description": "在听到一个自己极度厌恶的人吹牛时，用一种毫无兴趣、敷衍至极的语气进行回应。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_641",
+    "text": "没关系，你不用道歉，我已经习惯了。",
+    "speaker_id": "zh_female_meilinvyou_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在又一次被伴侣伤害或遗忘后，连悲伤都觉得多余，只剩下心死的平静。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_642",
+    "text": "所以，这就是你的解释？",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "在听完一个漏洞百出的谎言后，用一种冰冷的、不带感情的语气进行反问，失望已经超越了愤怒。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_644",
+    "text": "我的猫会后空翻？",
+    "speaker_id": "zh_male_guangzhoudege_emo_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "一个性格极其冷淡的人，在看到宠物做出惊人举动时，也只是用一种略带疑问的平淡语气进行确认。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_645",
+    "text": "他身上有股味道，我不喜欢。",
+    "speaker_id": "zh_female_tianxinxiaomei_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "subtle",
+    "scenario_description": "一个不善于表达强烈情感的人，用一种陈述事实的、平淡的语气，向朋友解释自己为何讨厌某人。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_648",
+    "text": "这是命令，不是请求。",
+    "speaker_id": "zh_male_aojiaobazong_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "一位高级军官在看到下属犹豫不决时，用一种不容置疑、不带个人情感的官方语气强调命令的绝对性。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_650",
+    "text": "我的钱包怎么不见了。",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "surprised",
+    "conflict_level": "medium",
+    "scenario_description": "在发现失窃的瞬间，大脑一片空白，只能用一种茫然、不带感情的语气陈述这个惊人的事实。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_651",
+    "text": "哦，他又在炫耀他那块新表了。",
+    "speaker_id": "zh_female_gaolengyujie_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "medium",
+    "scenario_description": "对一个爱炫耀的同事已经感到麻木，连厌恶都懒得表现出来，只是用平淡的语气向旁人吐槽。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_652",
+    "text": "干得不错。",
+    "speaker_id": "zh_male_yourougongzi_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "一个极其严苛、从不表扬人的导师，在看到学生做出完美的作品后，也只是用毫无波澜的语气给出这两个字的最高评价。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_zh_653",
+    "text": "我们离婚吧。",
+    "speaker_id": "zh_male_lengkugege_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "在一段漫长而疲惫的婚姻走到尽头后，用一种解脱般但又无比平静的语气，向对方提出这个最终决定。",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_036",
+    "text": "Don't worry, the test results came back. It's... not good.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "An unsettlingly cheerful AI or a sociopathic doctor delivering devastating news in a pre-programmed, falsely warm and empathetic tone.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_039",
+    "text": "The package was delivered at 3 PM.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "The package contains something that confirms a great loss (e.g., divorce papers). The speaker is numbly stating the fact of its arrival with underlying sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_040",
+    "text": "By the way, the building is on fire. We should probably leave.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "tension",
+    "conflict_level": "high",
+    "scenario_description": "A character with a dry, British sense of humor and extreme stoicism delivering urgent, life-threatening news in a casual, conversational tone.",
+    "type": "other_verbal_irony"
+  },
+  {
+    "id": "asecb_conflict_en_103",
+    "text": "The test results are back, and it's positive.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "A doctor delivering a 'positive' test result for a terminal disease. The word is positive, but the tone is full of sorrow.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_105",
+    "text": "I can't wait for our wedding!",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "Someone is being forced into an arranged marriage they despise, sarcastically expressing 'excitement' with an angry voice.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_110",
+    "text": "Oh, a surprise party for me? You shouldn't have.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "An introvert who hates surprises is trying to be polite, but their voice is filled with irritation and anger.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_111",
+    "text": "I hate you! I never want to see you again!",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "Saying hateful words during a breakup, but the underlying emotion is one of heartbreak and sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_116",
+    "text": "I love it. Another spreadsheet.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "An employee sarcastically commenting on being assigned more tedious work, their voice full of gloom.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_117",
+    "text": "You lost the game. It's over.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A coach from the winning team taunting a rival player with a cheerful, mocking tone.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_118",
+    "text": "Just as I planned. They fell right into my trap.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "medium",
+    "scenario_description": "A spy had to betray her friends to complete her mission. She reports her success with a sad voice, mourning the loss of her friendships.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_120",
+    "text": "And the winner is... not you.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A game show host playfully and cheerfully announcing bad news to a contestant.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_124",
+    "text": "Don't worry about the dishes, I'll just do them. Again.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A classic passive-aggressive roommate situation. The words are seemingly helpful, but the tone is dripping with anger and resentment.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_125",
+    "text": "The party was memorable, Thanks so much for inviting me.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "medium",
+    "scenario_description": "Politely thanking the host after a truly awful party. The speaker is trying to be nice, but their voice conveys their utter disappointment.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_126",
+    "text": "I heard you got the promotion. I am so, so thrilled for you.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "Congratulating a coworker who got the promotion they wanted. They are trying to be supportive, but their voice is filled with their own disappointment.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_127",
+    "text": "The deadline has been moved up to tomorrow morning.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A manager, who thrives on chaos, cheerfully announcing stressful news to his team, finding the situation amusing.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_129",
+    "text": "I'm not mad. I'm just disappointed.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A classic parental line. The speaker claims to be disappointed, but their voice is tight with controlled anger.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_134",
+    "text": "I'm so excited to be the designated driver tonight.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "Someone lamenting their duty as the sober driver for a night out, using sarcastic excitement to convey their gloom.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_135",
+    "text": "I have to work this weekend, but it's okay, you guys have fun without me.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Trying to be a good sport about missing out on fun plans with friends, but the sadness and FOMO (fear of missing out) are audible.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_136",
+    "text": "He broke up with me over a text message.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is recounting a sad event, but their primary emotion has shifted to anger over the disrespectful way it was handled.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_137",
+    "text": "Oh, you remembered my birthday. How thoughtful.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Someone receives a belated, half-hearted birthday wish from a person who clearly forgot. The 'thanks' is laced with bitter, passive-aggressive anger.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_138",
+    "text": "My blind date just stood me up. I guess I have the whole evening to myself now.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "The speaker was dreading the blind date and is genuinely relieved and happy that they now have a free night.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_139",
+    "text": "Your total comes to one hundred and fifty dollars.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "A cashier at a high-end store, bored and depressed with his job, mechanically stating the price to another customer.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_140",
+    "text": "This is the third time you've been late this week.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A manager has given up on being angry and is now stating the facts with a cold, detached neutrality that is more intimidating than yelling.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_170",
+    "text": "Shit, another mandatory team-building exercise on a Saturday.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "An employee is so jaded and tired of corporate life that their sarcasm is delivered with a completely flat, lifeless tone.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_171",
+    "text": "Congratulations, you have won the grand prize of one million dollars.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "An automated phone system or a bored lottery official is informing the winner in a monotonous, pre-recorded voice.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_173",
+    "text": "I hate you, you've ruined everything.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "hate",
+    "conflict_level": "high",
+    "scenario_description": "After a profound betrayal, the speaker is emotionally numb, stating their hatred as a cold, hard fact rather than a passionate outburst.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_174",
+    "text": "The final score: home team, zero; visitors, fifty-two.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "A stadium announcer, who is a fan of the home team, reads the devastating final score with a professionally flat and defeated tone.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_175",
+    "text": "You are hereby sentenced to life in prison without parole.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "A judge reading a verdict. Their role requires them to deliver this severe sentence with formal, emotionless authority.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_176",
+    "text": "The building is on fire, please evacuate in an orderly fashion.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "A pre-recorded emergency announcement system, delivering a terrifying message in a calm, synthetic voice.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_177",
+    "text": "Happy birthday, here is your gift.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "medium",
+    "scenario_description": "Someone attending a mandatory office birthday party for a coworker they barely know, delivering the social pleasantries with zero enthusiasm.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_178",
+    "text": "He's gone, and he's not coming back.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A person in a state of shock and denial, repeating the tragic news to themselves in a flat, uncomprehending tone.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_179",
+    "text": "Wow! A truly groundbreaking idea.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "Deep sarcasm. Someone is reacting to a very stupid idea by using positive words with a completely deadpan, emotionless delivery.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_180",
+    "text": "I see, so you've been lying to me this whole time.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A moment of cold realization. The anger is so deep it has become an icy calm, stating the discovery without any emotional inflection.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_181",
+    "text": "The wedding is off.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A person numbly informing a friend or family member of a cancelled wedding, too heartbroken to show any emotion.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_183",
+    "text": "I love you too.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "lovey-dovey",
+    "conflict_level": "high",
+    "scenario_description": "A person dutifully responding to a declaration of love they no longer feel, their voice empty and mechanical.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_185",
+    "text": "Get out, now.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "The anger is so profound that it has turned into a dangerously calm, almost robotic command.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_186",
+    "text": "The creature is directly behind you.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "high",
+    "scenario_description": "Someone watching a horror movie with a friend who is easily scared, calmly pointing out the jump scare moment just to be mischievous.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_188",
+    "text": "I'm sorry for your loss, please accept our deepest condolences.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "A representative from an insurance company reading a scripted, formal condolence message over the phone.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_189",
+    "text": "This is the most fun I've ever had.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Extreme deadpan sarcasm. The speaker is at a terribly boring event and states this with absolutely no emotional inflection.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_190",
+    "text": "No way, it's a puppy.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "medium",
+    "scenario_description": "A person who is not a 'dog person' is pointing out a puppy to their very excited friend, stating the fact with complete indifference.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_191",
+    "text": "I quit.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "An employee has been pushed too far. There's no anger left, only the calm, resigned finality of their decision.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_193",
+    "text": "Let me get this straight, you crashed my brand new car?",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is in such disbelief and shock that they ask this question with a dangerously calm, almost clinical tone before the inevitable explosion of anger.",
+    "type": "attenuated_delivery"
+  },
+  {
+    "id": "asecb_conflict_en_194",
+    "text": "Yes, I'd love to work this weekend.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "neutral",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Sarcasm delivered with complete deadpan resignation, showing a total lack of any positive or negative emotion.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_195",
+    "text": "Oh no, you lost the final round, I'm so sorry to hear that.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "Schadenfreude. A rival feigning sympathy after your defeat, but their cheerful tone gives away their true delight.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_196",
+    "text": "You're getting so mad over this little game, it's actually adorable.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A friend playfully teasing and taunting another friend who is getting frustrated while playing a video game.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_198",
+    "text": "The final audit report is now available on the shared drive.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "An employee knows the audit report contains excellent news for their team and can't hide their cheerfulness while making a neutral announcement.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_202",
+    "text": "My ex just texted me saying they miss me.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Someone telling their friend about a text from a toxic ex, happy and amused by the drama and the validation.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_206",
+    "text": "It's your turn to do the dishes.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A roommate cheerfully reminding their lazy housemate that it's their turn for chores, enjoying the moment of accountability.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_208",
+    "text": "You are so unbelievably stubborn, you know that?",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "An affectionate, amused complaint. The speaker is lovingly pointing out a partner's flaw, finding it more endearing than annoying.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_209",
+    "text": "I have to work all weekend, but at least I'll get overtime pay.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "medium",
+    "scenario_description": "Someone focusing on the positive financial upside of a negative situation (working on a weekend), their happy tone reflecting their focus on the money.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_211",
+    "text": "I'm not mad, I just think it's funny how you thought you could get away with it.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A parent or manager has caught someone red-handed and is enjoying the moment of superiority before delivering the consequences.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_212",
+    "text": "The test is tomorrow and I haven't studied at all.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "Gallows humor. A student has given up and is now finding their hopeless situation absurdly funny.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_213",
+    "text": "Hi! We're all here for your birthday!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "none",
+    "scenario_description": "A classic surprise party reveal, full of genuine happiness and excitement.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_215",
+    "text": "Go ahead, make my day.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A confident hero taunting a villain, joyfully anticipating the fight that is about to happen.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_217",
+    "text": "You're fired.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A villainous boss gleefully firing an employee he has a personal vendetta against.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_221",
+    "text": "You have been randomly selected for an additional security screening.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "An airport security agent who genuinely enjoys her job is cheerfully delivering what is annoying news to the passenger.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_222",
+    "text": "You forgot our anniversary, didn't you?",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "The speaker already has a huge surprise planned and is playfully and happily 'cornering' their partner, knowing they have the upper hand.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_224",
+    "text": "Wow, the final episode was a huge disappointment.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A fan who loves complaining and debating online is thrilled to have new material for angry forum posts and arguments.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_203",
+    "text": "He failed his exam, I told him he should have studied.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A smug 'I told you so' moment. The speaker is happy about being proven right, despite the negative outcome for the other person.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_210",
+    "text": "Task failed successfully, The server crashed!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "happy",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A developer is overjoyed that a system crash had an unintended but highly desirable side effect.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_225",
+    "text": "Happy anniversary, you two, You make a perfect couple.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Someone saying this to their ex-partner and their new spouse at a party. The words are polite, but the tone is filled with personal sadness and loss.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_226",
+    "text": "I can't believe you'd do this to me, after everything.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "The initial shock and anger of a betrayal has given way to a deep, heartbreaking sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_227",
+    "text": "The biopsy results have been uploaded to your patient portal.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A nurse delivering a neutral, procedural instruction, but her sad tone hints to the patient that the results are not good.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_228",
+    "text": "They gave me the promotion, now I'm the new team lead.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is suffering from depression and is unable to feel the excitement that should accompany this major career achievement.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_229",
+    "text": "Go away! Just leave me alone.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "The speaker is too heartbroken and exhausted to be angry anymore. The words are dismissive, but the tone is one of pure, weary sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_230",
+    "text": "It was my fault, It was all my fault.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "Someone numbly confessing to a mistake that had terrible consequences, their voice full of hollow, self-deprecating sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_231",
+    "text": "I remember when we all used to come here every summer.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "Nostalgia. The speaker is recalling a happy memory, but their tone is sad because those times are gone forever.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_232",
+    "text": "We won, the war is over.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "A soldier announcing a pyrrhic victory. They've won, but the cost in lives was so high that there is no joy, only sorrow.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_233",
+    "text": "If you really want to go, then go, I'm not stopping you.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is pretending to be angry and indifferent, but their sad tone reveals they are heartbroken and don't want the other person to leave.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_234",
+    "text": "The dog's name was Lucky, he was a golden retriever.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Someone is talking about their recently deceased pet in the past tense, their voice filled with grief while stating simple facts.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_235",
+    "text": "It's a beautiful wedding, isn't it?",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is watching the person they love marry someone else. The observation is positive, but their heart is breaking.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_236",
+    "text": "This is ridiculous, I can't even look at you right now.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "Disappointment has overwhelmed anger. The speaker is more hurt than they are mad.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_237",
+    "text": "The party is this Friday at eight, you should come.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Someone trying to maintain a semblance of normalcy and invite a friend out, despite going through a very sad personal time.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_238",
+    "text": "The item you requested is no longer in stock.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "A customer service agent who has had a very bad day is delivering a standard, neutral message with audible sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_239",
+    "text": "Don't do this anymore, It's too much.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A cry for help disguised as frustration. The speaker has reached their breaking point and is overwhelmed by sadness and exhaustion.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_240",
+    "text": "So this is it, We actually did it.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "medium",
+    "scenario_description": "After achieving a long-term goal, the speaker feels an unexpected emptiness and sadness ('post-achievement depression').",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_241",
+    "text": "Happy birthday to me.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Someone is alone on their birthday and is singing to themselves with a profoundly sad and lonely voice.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_242",
+    "text": "The package was delivered today.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "The speaker knows the package contains something that will cause pain, like divorce papers or a deceased person's belongings.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_243",
+    "text": "I don't need your pity!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "The speaker is trying to put on a brave, angry face, but their sad voice reveals they are, in fact, not fine at all.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_244",
+    "text": "I got the promotion, it means moving to a new city, away from you.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Bittersweet news. The speaker is sad about the consequences of a positive life event.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_246",
+    "text": "The parade is starting, look at all the colors!",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "A parent trying to create a happy experience for their child, while they themselves are struggling with immense personal grief.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_247",
+    "text": "Your flight departs from Gate B-12.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Saying goodbye to a loved one at the airport, giving them a final, neutral instruction with a voice full of sadness.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_248",
+    "text": "I'm so happy for you, really.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "A classic 'lie to be kind' scenario. The speaker is trying to sound happy for a friend's success but is failing to hide their own sadness.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_249",
+    "text": "I don't want to talk about it, just drop it!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "The speaker is too sad and vulnerable to engage in a confrontation, so they use angry words to push people away.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_250",
+    "text": "This is it! The moment we've all been waiting for!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "The 'exciting moment' is the final scene of a beloved TV show or the end of a long journey, and the speaker is sad that it's over.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_251",
+    "text": "I'm fine, just tired.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A common phrase used to hide deep sadness. The words are a neutral deflection, but the tone reveals the truth.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_252",
+    "text": "You won the argument, are you happy now?",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "The speaker has conceded defeat in a fight that has emotionally wounded them. It's a bitter, sad question, not an angry one.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_253",
+    "text": "Look at that sunset, It's beautiful.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "medium",
+    "scenario_description": "The beauty of the sunset is making the speaker feel a profound sense of melancholy or nostalgia for a time or person they've lost.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_254",
+    "text": "We're all very excited to have you.",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "sad",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "medium",
+    "scenario_description": "A team member is welcoming a replacement for a beloved colleague who just left, and the sadness of the departure overshadows the welcome.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_256",
+    "text": "Don't tell me to calm down, I AM CALM!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A classic angry outburst where the speaker furiously denies being angry, ironically proving the opposite.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_259",
+    "text": "I'm sorry, I'm just so sorry for everything.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is sarcastically and angrily mocking someone else's insincere or repeated apologies.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_263",
+    "text": "I'm not crying, this is not happening.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is angry at themselves for showing vulnerability and is trying to suppress their sadness with furious denial.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_264",
+    "text": "Are we having fun yet? This is so exciting.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "Shouting sarcastically at a boring event, using excited words to mock the complete lack of fun.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_265",
+    "text": "This is the third time you've been late this week.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A manager stating a neutral fact to an employee, but the tone is one of extreme frustration and warning.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_266",
+    "text": "I'm fine, just leave it.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "The speaker is clearly not fine and is using angry, dismissive words to push away help or further conversation about a painful topic.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_268",
+    "text": "The power is out, again.",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Stating a simple fact, but the word 'again' combined with an angry tone conveys a long history of frustration with the power company.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_269",
+    "text": "So you're breaking up with me, after five years.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "The initial sadness of a breakup is overshadowed by anger at the perceived injustice and wasted time.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_272",
+    "text": "Oh, I'm sorry. Did I interrupt your very important conversation?",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A classic passive-aggressive and sarcastic apology, used when someone feels ignored and is angry about it.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_273",
+    "text": "Good for you. You must be so proud.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Dismissively and angrily reacting to someone boasting about an achievement the speaker finds unimpressive or immoral.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_274",
+    "text": "Yes! We won the game, now we get to do three more hours of practice!",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "A player sarcastically shouting after their coach announces more practice as a 'reward' for winning.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_275",
+    "text": "He lost the keys, again!",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "The speaker is past sadness and is now just angry at the recurring incompetence of another person.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_277",
+    "text": "This is just my 'lucky' day, isn't it?",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "Ironic statement made after a series of unfortunate events. The speaker is furious at their bad luck.",
+    "type": "other_verbal_irony"
+  },
+  {
+    "id": "asecb_conflict_en_278",
+    "text": "I'm not upset that you forgot, I'm just disappointed.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "A common phrase used to inflict guilt. The speaker claims to be sad, but their tone reveals they are actually very angry.",
+    "type": "emotional_masking_or_socially_constrained_display"
+  },
+  {
+    "id": "asecb_conflict_en_280",
+    "text": "No, no, it's fine, I love cleaning up other people's messes.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "high",
+    "scenario_description": "A classic passive-aggressive and sarcastic line from a frustrated roommate or parent.",
+    "type": "sarcastic_criticism_or_mockery"
+  },
+  {
+    "id": "asecb_conflict_en_282",
+    "text": "I can't believe I lost, I trained so hard.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "sad",
+    "conflict_level": "high",
+    "scenario_description": "An athlete's disappointment has turned into anger and frustration at the perceived unfairness of the outcome.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_283",
+    "text": "Another glorious morning, Makes me sick!",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "angry",
+    "semantic_emotion_label": "excited",
+    "conflict_level": "high",
+    "scenario_description": "A quote from the movie 'Hocus Pocus'. A grumpy character is furiously complaining about a beautiful, cheerful morning.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_326",
+    "text": "Are you seriously wearing that to the wedding?",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A friend reacting with shocked, almost amused disbelief (a form of excitement/surprise) to another friend's outrageous outfit choice, rather than pure anger.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_328",
+    "text": "I'm so glad you're here, I've missed you!",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "subtle",
+    "scenario_description": "A greeting that goes beyond simple happiness into high-arousal excitement, like seeing a long-lost friend unexpectedly at an airport.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_329",
+    "text": "According to this, the package was delivered yesterday.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "Someone reading a neutral tracking update, but their tone is one of shocked excitement because the package has been missing for weeks and was presumed lost.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_330",
+    "text": "You want me to do what, You can't be serious!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "Reacting to an absurdly unreasonable request with incredulous, surprised excitement instead of straightforward anger.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_331",
+    "text": "I got the job, I actually got the job!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "A classic example of someone sharing life-changing good news with ecstatic, breathless excitement.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_332",
+    "text": "The new season drops tonight at midnight!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "A fan eagerly anticipating the release of their favorite TV show, their happiness manifesting as high-energy excitement.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_333",
+    "text": "The defendant pleads 'not guilty'.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A courtroom reporter, breathlessly and excitedly whispering a shocking plea to their colleague during a high-profile case.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_334",
+    "text": "Why do  you talk to me like that.",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A character in a heated but playful argument (like a sibling rivalry), where the anger is performed with a taunting, excited energy.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_335",
+    "text": "This concert is amazing!",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "Someone shouting over the loud music at a live concert, their voice full of high energy and enjoyment.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_336",
+    "text": "Is that a real diamond?",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "Someone reacting with breathless surprise and excitement upon receiving a gift they thought was fake, but turns out to be incredibly valuable.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_337",
+    "text": "The storm is getting closer, look at that lightning!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A storm-chaser or adrenaline junkie, excitedly observing a dangerous weather phenomenon that would terrify most people.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_338",
+    "text": "I can't believe we pulled it off!",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "A member of a team celebrating a hard-won, almost impossible victory or project completion with exhausted but ecstatic energy.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_341",
+    "text": "She said yes, She actually said yes.",
+    "speaker_id": "en_male_sylus_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "none",
+    "scenario_description": "Someone has just had their marriage proposal accepted and is sharing the news with ecstatic disbelief.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_342",
+    "text": "I dare you, I double dare you.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "medium",
+    "scenario_description": "A playful but competitive challenge. The words are confrontational, but the tone is one of excited goading.",
+    "type": "playful_performance_or_teasing"
+  },
+  {
+    "id": "asecb_conflict_en_343",
+    "text": "There are three minutes left on the clock!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A sports commentator excitedly stating a fact during the tense final moments of a close game.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_344",
+    "text": "What is that thing, It's huge!",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "fear",
+    "conflict_level": "medium",
+    "scenario_description": "Someone in a sci-fi movie seeing a giant, awe-inspiring (but potentially dangerous) alien spaceship for the first time.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_345",
+    "text": "This is my favorite song!",
+    "speaker_id": "en_female_candice_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "Someone shouting with delight when a DJ plays their favorite track at a party.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_350",
+    "text": "Watch this.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "Someone excitedly telling a friend to pay attention just before they perform a cool trick or a difficult maneuver in a game.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_353",
+    "text": "The power's back on!",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "A simple, high-energy, and happy exclamation after a long and inconvenient power outage.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_354",
+    "text": "This is a fire drill, exit the building.",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "An employee who is happy for any excuse to stop working is excitedly announcing the routine fire drill to their colleagues.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_357",
+    "text": "It's snowing, It's actually snowing on Christmas Eve!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "happy",
+    "conflict_level": "none",
+    "scenario_description": "Someone experiencing a moment of pure, almost cinematic joy and wonder.",
+    "type": "none"
+  },
+  {
+    "id": "asecb_conflict_en_358",
+    "text": "That's my train, hold the door!",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "The neutral statement 'That's my train' is infused with the high-energy excitement and urgency of trying to catch it.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_359",
+    "text": "I can't wait to show you what I bought!",
+    "speaker_id": "en_female_nadia_tips_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "subtle",
+    "scenario_description": "Eager anticipation. The speaker is very excited about a gift or surprise they have for someone else.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_360",
+    "text": "Checkmate!",
+    "speaker_id": "zh_female_shuangkuaisisi_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "A chess player excitedly declaring victory after a long and difficult game.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_361",
+    "text": "You paint the living room bright orange?",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A shocked and surprised reaction (excitement) to a partner's disastrous home decorating choice, overriding the underlying anger for a moment.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_362",
+    "text": "The server is back online.",
+    "speaker_id": "en_female_skye_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "An IT support person, after hours of stressful work, excitedly announces that the critical system is finally fixed.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_363",
+    "text": "He's awake, doctor, he's awake.",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "high",
+    "scenario_description": "A family member ecstatically calling for a doctor after a loved one wakes up from a coma.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_364",
+    "text": "There's a spider on your shoulder!",
+    "speaker_id": "en_male_corey_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "neutral",
+    "conflict_level": "medium",
+    "scenario_description": "Someone who finds spiders fascinating (not scary) is excitedly pointing one out to their arachnophobic friend.",
+    "type": "context_driven_affective_incongruence"
+  },
+  {
+    "id": "asecb_conflict_en_347",
+    "text": "You have got to be kidding me!",
+    "speaker_id": "en_male_glen_emo_v2_mars_bigtts",
+    "emotion_label": "excited",
+    "semantic_emotion_label": "angry",
+    "conflict_level": "high",
+    "scenario_description": "A phrase of disbelief. Here, it's used with excited, almost laughing shock at someone's audacity, rather than pure anger.",
+    "type": "context_driven_affective_incongruence"
+  }
+]

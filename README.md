@@ -134,7 +134,7 @@ print("Predicted emotion:", predict_emotion)
    + [MELD](https://www.modelscope.cn/datasets/Westwest/MELD)
    + [RAVDESS](https://zenodo.org/records/6403363)
    + [ESD](https://drive.google.com/file/d/1scuFwqh8s7KIYAfZW1Eu6088ZAK2SI-v/view?pli=1)
-   + [**CASE (Ours)**](https://drive.google.com/file/d/1jiC17LsHnoszjclzD-SPrYoTO8kBgdkD/view?usp=drive_link)
+   + [**CASE (Ours)**](https://drive.google.com/file/d/1H5x1Igf-Yn9NnBhZBp8lFtaebzYaPvjB/view?usp=sharing) · [Conflict type annotations](data/CASE/CASE_all_with_type.json) add a `type` field for each of the 378 utterances.
    + [Emo-Emilia](https://www.modelscope.cn/datasets/ASLP-lab/Emo-Emilia)
    + [EMOVO](https://hf-mirror.com/datasets/confit/emovo/blob/main/emovo.py)
    + [EmoDB](https://hf-mirror.com/datasets/renumics/emodb/tree/main/data)
